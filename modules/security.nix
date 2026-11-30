@@ -107,7 +107,7 @@
     systemd.tmpfiles.rules = [ "D! %T 1777 root root" ];
 
     # lock kernel modules after the system is initialized
-    security.lockKernelModules = true;
+    #security.lockKernelModules = true;
 
     # prevent replacing the currently running kernel
     security.protectKernelImage = true;
