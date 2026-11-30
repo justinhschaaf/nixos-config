@@ -80,6 +80,9 @@
     # Use Zen kernel instead https://github.com/zen-kernel/zen-kernel/wiki/Detailed-Feature-List
     boot.kernelPackages = pkgs.linuxPackages_zen;
 
+    # Re-enable ext4, exFAT, and NTFS. These are disabled by default because core system doesn't use them
+    boot.kernelModules = [ "ext4" "exfat" "ntfs3" ];
+
     # Set your time zone. This is set to default since Authentik overrides it.
     time.timeZone = lib.mkDefault "America/Los_Angeles";
 
