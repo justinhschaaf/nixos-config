@@ -9,9 +9,9 @@
         swap.size = "32G";
     };
 
-    # configure limine Windows dual boot https://wiki.gentoo.org/wiki/Limine#Dual-booting_with_Windows_in_Limine_.28UEFI.29
-    boot.loader.grub.enable = true;
-    boot.loader.limine.enable = false;
+    # enable limine bootloader over grub for testing
+    boot.loader.grub.enable = false;
+    boot.loader.limine.enable = true;
 
     js.backup = {
         enable = true;
