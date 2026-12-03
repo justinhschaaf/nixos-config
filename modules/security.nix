@@ -90,6 +90,9 @@
     boot.kernel.sysctl."net.ipv4.conf.all.send_redirects" = false;
     boot.kernel.sysctl."net.ipv4.conf.default.send_redirects" = false;
 
+    # set luks timeout, power off after this long not having a passphrase entered
+    boot.initrd.luks.timeout = 300;
+
     # Enable nodev and nosuid on most file systems
     # Not enabling noexec on most since I'm a developer, I need to do dev stuff!
     # noexec was enabled for /root, /home, /srv, and /var/log but Nix complained those aren't actual mounts

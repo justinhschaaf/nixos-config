@@ -94,6 +94,7 @@
                 type = "luks";
                 name = "cryptos";
                 settings.allowDiscards = true;
+                enrollFido2 = true;
                 content = rootContent;
             } else rootContent;
 

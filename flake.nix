@@ -50,7 +50,7 @@
         determinate.url = "https://flakehub.com/f/DeterminateSystems/determinate/*";
 
         # Disko disk partitioning
-        disko.url = "github:nix-community/disko/latest";
+        disko.url = "github:nix-community/disko";
         disko.inputs.nixpkgs.follows = "nixpkgs";
 
         # Home Manager
