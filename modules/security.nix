@@ -90,9 +90,6 @@
     boot.kernel.sysctl."net.ipv4.conf.all.send_redirects" = false;
     boot.kernel.sysctl."net.ipv4.conf.default.send_redirects" = false;
 
-    # set luks timeout, power off after this long not having a passphrase entered
-    boot.initrd.luks.timeout = 300;
-
     # Enable nodev and nosuid on most file systems
     # Not enabling noexec on most since I'm a developer, I need to do dev stuff!
     # noexec was enabled for /root, /home, /srv, and /var/log but Nix complained those aren't actual mounts
@@ -110,7 +107,12 @@
     systemd.tmpfiles.rules = [ "D! %T 1777 root root" ];
 
     # lock kernel modules after the system is initialized
-    security.lockKernelModules = true;
+    # this is disabled because it randomly breaks networking right now, need more time to troubleshoot
+    #security.lockKernelModules = true;
+
+    # Re-enable kernel modules disabled by the above
+    # use lsmod and a diff checker to investigate
+    #boot.kernelModules = [ "ext4" "exfat" "ntfs3" "pkcs8_key_parser" "uas" "usb_storage" ];
 
     # prevent replacing the currently running kernel
     security.protectKernelImage = true;
