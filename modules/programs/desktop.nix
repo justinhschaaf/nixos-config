@@ -66,6 +66,10 @@
         programs.obs-studio.enable = true;
         programs.obs-studio.enableVirtualCamera = true;
 
+        # solaar, logitech options replacement
+        programs.solaar.enable = true;
+        hardware.logitech.wireless.enable = true;
+
         # Firefox web browser
         programs.firefox = {
 
