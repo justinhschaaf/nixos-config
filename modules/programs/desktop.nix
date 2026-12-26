@@ -70,6 +70,9 @@
         programs.solaar.enable = true;
         hardware.logitech.wireless.enable = true;
 
+        # unifi endpoint
+        programs.unifi-endpoint.enable = true;
+
         # Firefox web browser
         programs.firefox = {
 
