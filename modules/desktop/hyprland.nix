@@ -65,7 +65,10 @@
 
         # Setting 2 defaults uses KDE for everything else Hyprland can't do
         # https://forum.manjaro.org/t/link-in-flatpak-apps-wont-open-on-click-since-anymore-last-update/149907/22
-        xdg.portal.config.common.default = [ "hyprland" "kde" ];
+        xdg.portal.config.common.default = [ "hyprland" "oo7-portal" "kde" ];
+
+        # enable oo7 secrets portal
+        services.oo7.enable = true;
 
         # Let us sign back in after locking the computer https://github.com/NixOS/nixpkgs/issues/143365
         # Using mkDefault so laptop can override it
