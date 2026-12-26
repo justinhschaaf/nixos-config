@@ -16,8 +16,8 @@
 
             # Editors
             #jetbrains.idea-oss
-            jetbrains.rust-rover
-            jetbrains.webstorm
+            rust-rover
+            webstorm
 
             # Java
             maven
